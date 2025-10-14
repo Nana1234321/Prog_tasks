@@ -10,9 +10,9 @@ def SortArr(nums: List[int]) -> List[int]:
     while left < right:
         if nums[left] == 0:
             left +=1
-        if nums[right] == 1:
+        elif nums[right] == 1:
             right -= 1
-        if nums[left] == 1 and nums[right] == 0:
+        elif nums[left] == 1 and nums[right] == 0:
             nums[left], nums[right] = nums[right], nums[left]
         
     return nums
